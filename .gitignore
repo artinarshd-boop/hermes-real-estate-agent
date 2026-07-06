@@ -1,0 +1,22 @@
+# Local environment variables
+.env
+
+# Google API Credentials (Private)
+credentials.json
+token.json
+
+# Python virtual environment
+RealStateAgentDashboard.venv/
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
